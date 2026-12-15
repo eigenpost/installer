@@ -11,6 +11,6 @@ FROM ghcr.io/eigenpost/mox:v0.0.15.8 AS mox
 # 0.7.0 was the first under the name Eigenpost, the first to read EIGENPOST_ names.
 FROM ghcr.io/eigenpost/webmail:0.16.0 AS webmail
 # Only minor versions move: a new major version of Postgres can't open the data of the old one.
-FROM postgres:16.15-alpine AS postgres
+FROM postgres:16.16-alpine AS postgres
 # mox's DNS resolver: Alpine's own unbound image, which publishes only latest, so pinned by digest.
 FROM alpinelinux/unbound:latest@sha256:6145b05bc4a60d53d9b015656bf354b2714bc3919a3378e096255d80fd64d2ba AS resolver
