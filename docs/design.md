@@ -1,4 +1,4 @@
-# How the Eigenpost server is built, and why
+# How the installer is built, and why
 
 The decisions behind `install.sh`, for whoever changes it. Operators need only the [README](../README.md).
 
