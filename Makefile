@@ -1,4 +1,4 @@
-# The webmail image the simulation runs; built from a checkout of eigenpost/webmail.
+# The webmail image the simulation runs; built from a checkout of eigenpost/eigenpost.
 WEBMAIL_IMAGE ?= eigenpost-webmail:dev
 WEBMAIL_SRC ?= ../webmail
 # Eigenpost's mox, with Sieve, built from a checkout of the fork until its image is published.

@@ -1,4 +1,4 @@
-# Eigenpost server
+# Eigenpost installer
 
 One script that turns a fresh Linux server into a mail server with Eigenpost's webmail: the
 [mox](https://github.com/mjl-/mox) mail server, the webmail and admin app, their database, and HTTPS.
@@ -19,10 +19,10 @@ One script that turns a fresh Linux server into a mail server with Eigenpost's w
 
 ## Install
 
-Download the [latest release](https://github.com/eigenpost/server/releases/latest) and run it as root:
+Download the [latest release](https://github.com/eigenpost/installer/releases/latest) and run it as root:
 
 ```sh
-curl -fLO https://github.com/eigenpost/server/releases/latest/download/eigenpost-server.tar.gz
+curl -fLO https://github.com/eigenpost/installer/releases/latest/download/eigenpost-server.tar.gz
 tar -xzf eigenpost-server.tar.gz
 cd eigenpost-server
 sh install.sh
@@ -100,7 +100,7 @@ by hand. To upgrade with the installer, run the new release over the old install
 
 ```sh
 rm -rf eigenpost-server eigenpost-server.tar.gz
-curl -fLO https://github.com/eigenpost/server/releases/latest/download/eigenpost-server.tar.gz
+curl -fLO https://github.com/eigenpost/installer/releases/latest/download/eigenpost-server.tar.gz
 tar -xzf eigenpost-server.tar.gz
 cd eigenpost-server
 sh install.sh      # add --dir if you installed elsewhere
@@ -127,8 +127,6 @@ database.
 
 - The install checks port 25 and reverse DNS and says what it found. Mail to other servers waits until
   port 25 is open.
-- mox sees every webmail sign-in as coming from the server itself, so its slowdown after failed
-  sign-ins applies to everyone at once.
 - Each run replaces `compose.yaml`. Put your own changes, such as another logging driver, in
   `compose.override.yaml` beside it: no run touches that file, and every run uses it.
 - Something wrong? `docker compose -f /opt/eigenpost/compose.yaml logs` shows the mail server and the
