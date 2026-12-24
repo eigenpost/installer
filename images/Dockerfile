@@ -13,4 +13,4 @@ FROM ghcr.io/eigenpost/webmail:0.19.0 AS webmail
 # Only minor versions move: a new major version of Postgres can't open the data of the old one.
 FROM postgres:16.15-alpine AS postgres
 # mox's DNS resolver: Alpine's own unbound image, which publishes only latest, so pinned by digest.
-FROM alpinelinux/unbound:latest@sha256:6145b05bc4a60d53d9b015656bf354b2714bc3919a3378e096255d80fd64d2ba AS resolver
+FROM alpinelinux/unbound:latest@sha256:ed48b281389f46e909104dd3f2622d26b9a91131203d94a9b3c50b40b404373d AS resolver
